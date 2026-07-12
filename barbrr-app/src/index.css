@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #17140F;
+  margin: 0;
+}
+
+::selection {
+  background: #C99A4B;
+  color: #17140F;
+}
